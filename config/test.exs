@@ -6,10 +6,11 @@ import Config
 # to provide built-in test partitioning in CI environment.
 # Run `mix help test` for more information.
 config :pruebaQL, PruebaQL.Repo,
-  username: "postgres",
-  password: "postgres",
+  username: "fabricio",
+  password: "Prueba2*",
   hostname: "localhost",
   database: "pruebaql_test#{System.get_env("MIX_TEST_PARTITION")}",
+  template: "template0",
   pool: Ecto.Adapters.SQL.Sandbox,
   pool_size: System.schedulers_online() * 2
 
